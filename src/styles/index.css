@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global tweaks */
+html,
+body {
+	scroll-behavior: smooth;
+}
+
+/* Custom utilities for glass / hero layout */
+.glass-panel {
+	@apply bg-glass-gradient bg-clip-padding backdrop-blur-xl border border-white/10 rounded-2xl shadow-glass;
+}
+
+.hero-layer {
+	position: absolute;
+	border-radius: 999px;
+	filter: blur(40px);
+	opacity: 0.55;
+}
+
+/* Marquee wrapper */
+.marquee-track {
+	display: flex;
+	width: max-content;
+	animation: marquee 35s linear infinite;
+}
+
+/* Visually-hidden text for accessibility where needed */
+.visually-hidden {
+	border: 0;
+	clip: rect(0 0 0 0);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	width: 1px;
+}
